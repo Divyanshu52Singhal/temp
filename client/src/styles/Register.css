@@ -1,0 +1,366 @@
+/* Register.css - Blogger Theme Styling */
+
+/* Color Variables */
+:root {
+  --blogger-orange: #ff6b35;
+  --blogger-orange-dark: #f7931e;
+  --blogger-gradient: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  --page-gradient: linear-gradient(135deg, #ff6b 0%, #ffffff 50%, #e3f2fd 100%);
+  --card-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  --card-shadow-hover: 0 15px 50px rgba(0, 0, 0, 0.15);
+  --border-radius: 16px;
+}
+
+/* Page Background */
+.register-page {
+  min-height: 100vh;
+  background: var(--page-gradient);
+  padding: 3rem 0;
+}
+
+/* Register Card */
+.register-card {
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+  padding: 3rem;
+  margin-bottom: 2rem;
+}
+
+/* Header */
+.register-header {
+  margin-bottom: 2rem;
+}
+
+.blogger-logo-register {
+  font-size: 4rem;
+  color: var(--blogger-orange);
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.register-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.register-subtitle {
+  font-size: 1rem;
+  color: #6c757d;
+  margin-bottom: 0;
+}
+
+/* Form Sections */
+.form-section {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.form-section:last-of-type {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 3px solid var(--blogger-orange);
+  display: inline-block;
+}
+
+/* Form Labels */
+.form-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.form-label i {
+  color: var(--blogger-orange);
+}
+
+/* Form Controls */
+.form-control,
+.form-select {
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--blogger-orange);
+  box-shadow: 0 0 0 0.2rem rgba(255, 107, 53, 0.15);
+}
+
+.form-control.is-invalid,
+.form-select.is-invalid {
+  border-color: #dc3545;
+}
+
+.form-control.is-invalid:focus,
+.form-select.is-invalid:focus {
+  box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.15);
+}
+
+/* Input Groups */
+.input-group .form-control {
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+}
+
+.input-group .btn-outline-secondary {
+  border: 2px solid #e9ecef;
+  border-left: none;
+  border-radius: 0 8px 8px 0;
+  color: #6c757d;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.input-group .btn-outline-secondary:hover {
+  background: #f8f9fa;
+  color: var(--blogger-orange);
+  border-color: #e9ecef;
+}
+
+.input-group .form-control.is-invalid {
+  border-right: none;
+}
+
+.input-group .form-control.is-invalid ~ .btn-outline-secondary {
+  border-color: #dc3545;
+}
+
+/* Validation Feedback */
+.invalid-feedback {
+  display: block;
+  font-size: 0.875rem;
+  color: #dc3545;
+  margin-top: 0.25rem;
+}
+
+.form-text {
+  font-size: 0.875rem;
+  color: #6c757d;
+  margin-top: 0.25rem;
+  display: block;
+}
+
+/* Buttons */
+.btn-blogger-gradient {
+  background: var(--blogger-gradient);
+  border: none;
+  color: white;
+  padding: 0.875rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+}
+
+.btn-blogger-gradient:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+  color: white;
+}
+
+.btn-blogger-gradient:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-blogger-gradient:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Links */
+.login-link {
+  color: var(--blogger-orange);
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.login-link:hover {
+  color: var(--blogger-orange-dark);
+  text-decoration: underline;
+}
+
+/* Alert */
+.alert {
+  border-radius: 8px;
+  border: none;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+.alert-danger {
+  background: linear-gradient(135deg, #fff5f5 0%, #ffe5e5 100%);
+  color: #dc3545;
+}
+
+/* Spinner */
+.spinner-border-sm {
+  width: 1rem;
+  height: 1rem;
+  border-width: 0.15rem;
+}
+
+/* Select Styling */
+.form-select {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 16px 12px;
+  cursor: pointer;
+}
+
+.form-select:focus {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23ff6b35' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .register-title {
+    font-size: 2rem;
+  }
+
+  .blogger-logo-register {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .register-page {
+    padding: 2rem 0;
+  }
+
+  .register-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .register-title {
+    font-size: 1.75rem;
+  }
+
+  .register-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .blogger-logo-register {
+    font-size: 3rem;
+  }
+
+  .section-title {
+    font-size: 1.1rem;
+  }
+
+  .form-section {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .register-page {
+    padding: 1rem 0;
+  }
+
+  .register-card {
+    padding: 1.5rem 1rem;
+    border-radius: 12px;
+  }
+
+  .register-title {
+    font-size: 1.5rem;
+  }
+
+  .blogger-logo-register {
+    font-size: 2.5rem;
+  }
+
+  .btn-blogger-gradient {
+    padding: 0.75rem 1.25rem;
+    font-size: 1rem;
+  }
+
+  .section-title {
+    font-size: 1rem;
+  }
+
+  .form-control,
+  .form-select {
+    font-size: 0.9rem;
+    padding: 0.625rem 0.875rem;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.register-card {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Progress Indicator (Optional Enhancement) */
+.form-progress {
+  height: 4px;
+  background: #e9ecef;
+  border-radius: 2px;
+  margin-bottom: 2rem;
+  overflow: hidden;
+}
+
+.form-progress-bar {
+  height: 100%;
+  background: var(--blogger-gradient);
+  transition: width 0.3s ease;
+}
+
+/* Focus States */
+.form-control:focus,
+.form-select:focus,
+.btn:focus {
+  outline: none;
+}
+
+/* Placeholder Styling */
+.form-control::placeholder {
+  color: #adb5bd;
+  opacity: 1;
+}
+
+.form-select option {
+  padding: 0.5rem;
+}
